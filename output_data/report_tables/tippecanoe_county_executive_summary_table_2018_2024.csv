@@ -1,0 +1,11 @@
+metric,value
+analysis_county,Tippecanoe County
+analysis_year_range,2018-2024
+strongest_year,2024
+strongest_year_average_ndvi,0.719233
+weakest_year,2021
+weakest_year_average_ndvi,0.634849
+largest_decline_period,2021-2020
+largest_decline_average_change,-0.070167
+largest_improvement_period,2024-2023
+largest_improvement_average_change,0.072691

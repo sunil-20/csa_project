@@ -1,0 +1,49 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+*.json
+!*package*.json
+!*tsconfig*.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Exclude large generated data
+output_data/seasonal_ndvi_rasters/
+output_data/ndvi_classification_rasters/
+output_data/grid_based_ndvi_datasets/
+output_data/multi_year_comparison_datasets/
+
+# Keep final report assets
+!output_data/report_figures/
+!output_data/report_tables/
+!output_data/report_figures/**
+!output_data/report_tables/**
